@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { toast } from "react-toastify";
-import { useCart } from "../Context/CartContext";
+import { useCart } from "../Context/cartcontext";
 import { MockProduct } from "../Data/mockproduct";
 import { useSearchParams } from "react-router-dom";
 
